@@ -1,6 +1,11 @@
+
 venv/
+.venv/
 __pycache__/
-*.py[cod]
+*.pyc
 .env
 .DS_Store
-*.log
+
+datasets/processed_dataset.csv
+datasets/zero_trust_audit.db
+zero_trust_audit_report.csv
